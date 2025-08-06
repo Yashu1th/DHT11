@@ -3,11 +3,11 @@
 #include <DHT.h>
 
 // Replace with your network credentials
-const char* ssid = "realme 8i";
-const char* password = "shreyajohn";
+const char* ssid = "WIFI USERNAME";
+const char* password = "WIFI PASSWORD";
 
 // Replace with your ThingSpeak API Key
-String serverName = "http://api.thingspeak.com/update?api_key=BFU56YS44BWCG7TR";
+String serverName = "http://api.thingspeak.com/update?api_key=APIKEY";
 
 // Timer setup
 unsigned long lastTime = 0;
